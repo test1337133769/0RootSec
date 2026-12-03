@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" fill="none">
-  <path d="M24 4L41.3 14V34L24 44L6.7 34V14L24 4Z" stroke="#CBD5CE" stroke-width="1.5"/>
-  <path d="M24 9.5L36.5 16.7V31.3L24 38.5L11.5 31.3V16.7L24 9.5Z" stroke="#080B0A" stroke-width="2" stroke-linejoin="miter"/>
-  <path d="M17.5 30.5L30.5 17.5" stroke="#3D7A1C" stroke-width="2.2" stroke-linecap="square"/>
-  <circle cx="24" cy="24" r="3" fill="#3D7A1C"/>
-  <circle cx="30.5" cy="17.5" r="1.8" fill="#1F4D10"/>
-  <circle cx="17.5" cy="30.5" r="1.8" fill="#1F4D10"/>
-  <text x="56" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.03em" fill="#080B0A">0Root<tspan fill="#3D7A1C">Sec</tspan></text>
-</svg>
